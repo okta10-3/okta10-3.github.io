@@ -1,0 +1,15 @@
+h1 {
+    front-size: 24px;
+    front-weight: 500;
+    color:lightcoral
+}
+
+h2 {
+    front-size: 20px;
+
+}
+
+p {
+    front-size: 16px;
+    color: rgb(44, 79, 91);
+}
